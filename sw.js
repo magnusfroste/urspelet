@@ -1,5 +1,5 @@
 /* Urspelet — offline efter första besöket. */
-const CACHE = 'varlden-urspelet-v1';
+const CACHE = 'varlden-urspelet-v2';
 const ASSETS = ["./","index.html","bas.css","ram.js","info.js","app.js","kotten.js","kotten/hej-utan.svg","sma-ljud.js","larare.html","manifest.webmanifest","icon-180.png","icon-512.png"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));

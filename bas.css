@@ -164,3 +164,11 @@ a { color: var(--accent); }
 }
 #valen, #valen2 { display: grid; gap: 14px; }
 #valen:empty, #valen2:empty { display: none; }
+
+/* ---------- Kotten's corner ----------
+   On skolappar.org Kotten, Skolappar's home button, floats at the top left. The 80 × 80 px there
+   (inside the safe edges) stay empty on every screen: top rows are at least 80 px tall and start
+   88 px in, screens without a top row start 80 px down. */
+#start { padding-top: calc(80px + env(safe-area-inset-top)); }
+.spelhuvud { min-height: 80px; padding-left: 88px; }
+.lager { padding-top: calc(80px + env(safe-area-inset-top)); }
