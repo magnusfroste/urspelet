@@ -1,0 +1,25 @@
+{
+  "name": "Urspelet",
+  "short_name": "Urspelet",
+  "description": "Kasta, kör och landa på rosetterna – ett 4 500 år gammalt spel från Ur i Mesopotamien. Spela mot Kotten.",
+  "lang": "sv",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#e9e4d8",
+  "theme_color": "#e9e4d8",
+  "icons": [
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

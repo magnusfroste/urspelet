@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Urspelet — det kungliga spelet från Ur</title>
+<meta name="description" content="Det kungliga spelet från Ur är 4 500 år gammalt. Kasta fyra tärningar, kör dina pjäser runt brädet, landa på rosetterna och slå ut Kotten. Lär dig steg för steg. Svenska, för åk 1–9, fungerar offline.">
+<meta name="theme-color" content="#e9e4d8">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-08">
+<link rel="canonical" href="https://urspelet.skolappar.org/">
+<meta property="og:title" content="Urspelet — det kungliga spelet från Ur">
+<meta property="og:description" content="Kasta, kör och landa på rosetterna – ett 4 500 år gammalt spel från Ur i Mesopotamien. Spela mot Kotten.">
+<meta property="og:url" content="https://urspelet.skolappar.org/">
+<meta property="og:image" content="https://urspelet.skolappar.org/delningsbild.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sv_SE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-180.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="bas.css">
+<style>
+  :root { --bak: #e9e4d8; --accent: #2b5a8f; --mjuk: #d7e2f0; }
+</style>
+</head>
+<body>
+<main id="start">
+  <header class="topp">
+    <img src="kotten/hej-utan.svg" alt="Kotten">
+    <div><h1>Urspelet</h1><p class="under">Ett av världens äldsta brädspel – från Mesopotamien</p></div>
+  </header>
+  <button id="minikarta" class="minikarta" type="button" aria-label="Var kommer spelet ifrån?"></button>
+  <div id="valen"></div>
+  <nav class="meny" aria-label="Välj hur du vill spela">
+    <button class="stor huvud" type="button" data-lage="lar">Lär dig spelet <small>steg för steg</small></button>
+    <button class="stor" type="button" data-lage="kotten">Spela mot Kotten</button>
+    <div class="valgrupp"><h2>Hur svår ska Kotten vara?</h2><div class="segment" id="nivaer"></div></div>
+    <button class="stor" type="button" data-lage="tva">Två spelare <small>på samma skärm</small></button>
+  </nav>
+  <div id="valen2"></div>
+  <details class="vuxen">
+    <summary>För dig som är vuxen</summary>
+    <p>Urspelet är <b>det kungliga spelet från Ur</b>, ett kapplöpningsspel från Mesopotamien (dagens Irak). Brädorna är omkring 4 500 år gamla. Reglerna vi spelar är en rekonstruktion, byggd på en lertavla från 177 f.Kr. som Irving Finkel vid British Museum har tolkat.</p>
+    <p>Barnet tränar sannolikhet (varför blir det oftast 2?), att räkna steg och att väga risk mot säkerhet. Kotten finns i tre nivåer. Inga konton, ingen reklam, inget barns data lämnar enheten.</p>
+    <p><a href="larare.html">Till lärarsidan</a> – regler, vad spelet tränar, Lgr22 och källor.</p>
+  </details>
+  <p class="version">Version 1 · uppdaterad 2026-12-08</p>
+</main>
+<section id="spel" hidden aria-label="Spelet">
+  <header class="spelhuvud">
+    <button id="tillMeny" type="button" aria-label="Till menyn">‹ Meny</button>
+    <div id="status" aria-live="polite"></div>
+    <button id="oppnaRam" type="button" aria-label="Var kommer spelet ifrån?"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 12h19M12 2.5c3 3 3 16 0 19M12 2.5c-3 3-3 16 0 19" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  </header>
+  <div id="coach" hidden><span class="coach-steg"></span><p class="coach-text"></p><button type="button"></button></div>
+  <div id="prat"><img src="kotten/hej-utan.svg" alt="Kotten"><p id="bubbla" aria-live="polite"></p></div>
+  <div id="bord"></div>
+  <div id="kontroll"></div>
+</section>
+<div id="ramlager" class="lager" hidden role="dialog" aria-modal="true" aria-label="Var kommer spelet ifrån?"><div class="kort ramkort"></div></div>
+<div id="slut" class="lager" hidden role="dialog" aria-modal="true" aria-label="Spelet är slut"><div class="kort"></div></div>
+<script src="kotten.js"></script>
+<script src="sma-ljud.js"></script>
+<script src="ram.js"></script>
+<script src="info.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
