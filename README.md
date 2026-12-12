@@ -1,10 +1,18 @@
 # Urspelet
 
-**Det kungliga spelet från Ur**, ett kapplöpningsspel från Mesopotamien (dagens Irak), omkring 4 500 år
-gammalt — i serien *Världens spel* på skolappar.org. Lär dig steg för steg, spela mot Kotten (Snäll, Klurig,
-Mästare) eller två på samma skärm. Hela spelet (7 pjäser) eller kort spel (3). Svenska, fungerar offline.
+Det kungliga spelet från Ur är 4 500 år gammalt. Kasta fyra tärningar, kör dina pjäser runt brädet, landa på rosetterna och slå ut Kotten. Lär dig steg för steg. Svenska, för åk 1–9, fungerar offline.
 
-Adress när den publiceras: `https://urspelet.skolappar.org/`.
+![Urspelet](https://www.skolappar.org/images/a84b9c6b8b5494ace8603700a66dddb8.png)
+
+**Spela:** https://urspelet.skolappar.org · **På Skolappar:** [skolappar.org/app/urspelet](https://www.skolappar.org/app/urspelet) · öppen källkod (MIT)
+
+## Läroplanen
+
+Urspelet är gjord efter svensk läroplan (Lgr22) men är ännu inte kopplad till ett visst centralt innehåll på Skolappar.
+
+## Om Skolappar
+
+Urspelet är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lgr22), är gratis att använda och är öppen källkod. Urspelet körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
 
 ## Regler (så som appen spelar dem)
 
@@ -46,3 +54,13 @@ Inga beroenden, inget byggsteg, inga anrop utanför appen när den körs. Inga r
 Texten, reglerna och koden skrevs med AI när spelet byggdes och ligger färdiga i appen. Kotten är vanlig
 programkod i webbläsaren, inte en AI-tjänst. Inget skickas till någon AI när barnet spelar, inget barns data
 lämnar enheten och barnet kan därför aldrig få ett oväntat svar.
+
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
+## Licens
+
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
